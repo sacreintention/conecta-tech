@@ -132,6 +132,41 @@ h1 {
   color: var(--roxo-claro);
 }
 
+.secao {
+  padding-block: clamp(2.75rem, 6vw, 5rem);
+}
+
+.titulo-secao {
+  margin-bottom: 1.5rem;
+  color: var(--roxo);
+  font: 400 clamp(2rem, 4.5vw, 3.5rem)/1.05 var(--fonte-titulo);
+  letter-spacing: -0.03em;
+}
+
+.trilhas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+}
+
+.trilha {
+  min-width: 0;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--borda);
+  border-top: 4px solid var(--roxo);
+  background: #fff;
+}
+
+.trilha h3 {
+  margin-bottom: 0.55rem;
+  color: var(--roxo);
+  font-size: 1.24rem;
+}
+
+.trilha p {
+  color: var(--texto-secundario);
+}
+
 @media (min-width: 48rem) {
   .abertura-grade {
     grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
