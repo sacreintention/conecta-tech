@@ -18,6 +18,8 @@ A Conecta Tech é uma iniciativa fictícia que apresenta carreiras em tecnologia
 
 ## Como visualizar
 
+Abra o [site Conecta Tech no GitHub Pages](https://sacreintention.github.io/conecta-tech/).
+
 Baixe ou clone este repositório e abra o arquivo `index.html` no navegador. Mantenha o arquivo `style.css` na mesma pasta. O menu leva às seções da própria página.
 
 ## O que aprendi
