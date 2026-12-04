@@ -1,0 +1,139 @@
+:root {
+  --tinta: #231d32;
+  --roxo: #2e2058;
+  --roxo-claro: #e2d9ff;
+  --lima: #e1f581;
+  --papel: #f8f6ff;
+  --borda: #d8cde8;
+  --texto-secundario: #564b66;
+  --fonte-titulo: Georgia, "Times New Roman", serif;
+  --fonte-texto: "Segoe UI", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--tinta);
+  background: var(--papel);
+  font: 1rem/1.6 var(--fonte-texto);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.25em;
+}
+
+a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+
+.container {
+  width: min(100% - 2.5rem, 68rem);
+  margin-inline: auto;
+}
+
+.atalho {
+  position: absolute;
+  z-index: 1;
+  inset: 0.75rem auto auto 1.25rem;
+  padding: 0.5rem 1rem;
+  transform: translateY(-180%);
+  color: var(--tinta);
+  background: var(--lima);
+}
+
+.atalho:focus {
+  transform: translateY(0);
+}
+
+.cabecalho {
+  background: var(--papel);
+  border-bottom: 1px solid var(--borda);
+}
+
+.barra,
+.barra nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.barra {
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding-block: 0.75rem;
+}
+
+.barra nav {
+  gap: 0.25rem clamp(0.85rem, 2.5vw, 2rem);
+}
+
+.barra nav a,
+.marca {
+  display: inline-block;
+  padding-block: 0.5rem;
+  font-weight: 650;
+}
+
+.marca {
+  color: var(--roxo);
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+.barra nav a:hover,
+.marca:hover {
+  text-decoration-thickness: 2px;
+}
+
+.abertura {
+  color: var(--papel);
+  background: var(--roxo);
+}
+
+.abertura-grade {
+  display: grid;
+  align-items: end;
+  gap: clamp(2rem, 5vw, 4.25rem);
+  padding-block: clamp(3.5rem, 8vw, 7rem);
+}
+
+h1 {
+  max-width: 13ch;
+  color: var(--lima);
+  font: 400 clamp(2.9rem, 7vw, 5.5rem)/0.99 var(--fonte-titulo);
+  letter-spacing: -0.04em;
+  overflow-wrap: break-word;
+}
+
+.sobre {
+  max-width: 36ch;
+  padding-top: 1.05rem;
+  border-top: 1px solid var(--roxo-claro);
+}
+
+.sobre h2 {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.sobre p {
+  color: var(--roxo-claro);
+}
+
+@media (min-width: 48rem) {
+  .abertura-grade {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  }
+}
