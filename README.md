@@ -1,8 +1,9 @@
 # Conecta Tech
 
-**Aluno** · [Nome completo]  
-**Turma** · [Turma]  
-**Data** · [dia/mês/ano]  
+**Aluno** · Pedro Henrique<br>
+**Turma** · 3°A<br>
+**Data da atividade** · 04/12/2026<br>
+**Data de entrega** · __________<br>
 **Usuário no GitHub** · sacreintention<br>
 **Repositório público** · [sacreintention/conecta-tech](https://github.com/sacreintention/conecta-tech)
 
@@ -33,4 +34,4 @@ A grade do CSS mantém os cards lado a lado quando há espaço e os empilha em t
 ## Questões e apoio de IA
 
 As respostas de referência estão em [questoes.md](questoes.md) e a atividade está reunida na [resolução em PDF](resolucao.pdf).
-O ChatGPT foi usado para preparar a estrutura, os textos, os estilos e os exemplos de respostas. Preencha a identificação no README e no rodapé e revise a explicação do projeto e as respostas antes de enviar.
+O ChatGPT foi usado para preparar a estrutura, os textos, os estilos e os exemplos de respostas. Revise a explicação do projeto e as respostas antes de enviar.
