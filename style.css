@@ -167,8 +167,61 @@ h1 {
   color: var(--texto-secundario);
 }
 
+.comecar {
+  background: var(--roxo-claro);
+}
+
+.plano {
+  display: grid;
+  align-items: start;
+  gap: 1rem 2rem;
+}
+
+.plano .titulo-secao {
+  margin-bottom: 0;
+}
+
+.passos {
+  display: grid;
+  gap: 0.85rem;
+  margin: 0;
+  padding-inline-start: 1.6rem;
+}
+
+.passos li {
+  padding-inline-start: 0.35rem;
+}
+
+.passos li::marker {
+  color: var(--roxo);
+  font-weight: 700;
+}
+
+.rodape {
+  color: var(--papel);
+  background: var(--roxo);
+}
+
+.assinatura {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1.25rem;
+  padding-block: 1.25rem;
+  overflow-wrap: anywhere;
+}
+
+.assinatura p:last-child {
+  color: var(--roxo-claro);
+}
+
 @media (min-width: 48rem) {
   .abertura-grade {
     grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  }
+
+  .plano {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
   }
 }
