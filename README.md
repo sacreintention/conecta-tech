@@ -3,8 +3,8 @@
 **Aluno** · [Nome completo]  
 **Turma** · [Turma]  
 **Data** · [dia/mês/ano]  
-**Usuário no GitHub** · [usuário]  
-**Repositório público** · [link após publicação]
+**Usuário no GitHub** · sacreintention<br>
+**Repositório público** · [sacreintention/conecta-tech](https://github.com/sacreintention/conecta-tech)
 
 ## Sobre o projeto
 
@@ -30,5 +30,5 @@ A grade do CSS mantém os cards lado a lado quando há espaço e os empilha em t
 
 ## Questões e apoio de IA
 
-As respostas de referência estão em [questoes.md](questoes.md).
+As respostas de referência estão em [questoes.md](questoes.md) e a atividade está reunida na [resolução em PDF](resolucao.pdf).
 O ChatGPT foi usado para preparar a estrutura, os textos, os estilos e os exemplos de respostas. Preencha a identificação no README e no rodapé e revise a explicação do projeto e as respostas antes de enviar.
